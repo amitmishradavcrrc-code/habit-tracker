@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📊 Habit Dashboard</h1>
+
+    <div class="top-buttons">
+      <a href="add.html">
+        <button class="main-btn">➕ Add Habit</button>
+      </a>
+
+      <a href="index.html">
+        <button class="secondary-btn">🏠 Home</button>
+      </a>
+    </div>
+
+    <div id="habitList"></div>
+
+    <div class="chart-box">
+      <h2>📈 Habit Streak Graph</h2>
+      <canvas id="habitChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <h2>🥧 Completed vs Missed</h2>
+      <canvas id="pieChart"></canvas>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
